@@ -1,0 +1,183 @@
+[2026-02-28 19:37:34,593: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 19:37:34,624: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-02-28 19:37:34,625: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 19:37:34,635: INFO/MainProcess] mingle: searching for neighbors
+[2026-02-28 19:37:35,650: INFO/MainProcess] mingle: all alone
+[2026-02-28 19:37:35,671: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.
+[2026-02-28 19:40:53,400: INFO/MainProcess] Task tasks.video_tasks.test_task[bb9dc139-f439-4085-abe8-8c12589fb4f5] received
+[2026-02-28 19:40:53,407: INFO/ForkPoolWorker-1] Test task received message: Hello from BharatChef API!
+[2026-02-28 19:40:56,412: INFO/ForkPoolWorker-1] Task tasks.video_tasks.test_task[bb9dc139-f439-4085-abe8-8c12589fb4f5] succeeded in 3.010551466999459s: {'status': 'success', 'message': 'Processed: Hello from BharatChef API!', 'timestamp': 1772307656.4108367}
+[2026-02-28 19:44:20,645: INFO/MainProcess] Task tasks.video_tasks.process_video[6da5dcfb-c619-414e-9459-cd0c9f8b9813] received
+[2026-02-28 19:44:20,649: INFO/ForkPoolWorker-1] Starting video processing for video_id: test123
+[2026-02-28 19:44:20,650: INFO/ForkPoolWorker-1] Video test123: Downloading video (10%)
+[2026-02-28 19:44:22,654: INFO/ForkPoolWorker-1] Video test123: Extracting frames (20%)
+[2026-02-28 19:44:24,658: INFO/ForkPoolWorker-1] Video test123: Action recognition (40%)
+[2026-02-28 19:44:26,662: INFO/ForkPoolWorker-1] Video test123: Object detection (60%)
+[2026-02-28 19:44:28,666: INFO/ForkPoolWorker-1] Video test123: Flame analysis (70%)
+[2026-02-28 19:44:30,670: INFO/ForkPoolWorker-1] Video test123: Visual analysis (80%)
+[2026-02-28 19:44:32,674: INFO/ForkPoolWorker-1] Video test123: Temporal alignment (90%)
+[2026-02-28 19:44:34,678: INFO/ForkPoolWorker-1] Video test123: Generating scores (95%)
+[2026-02-28 19:44:36,247: INFO/MainProcess] Task tasks.video_tasks.process_video[c02b3c52-8c02-41fd-9bc1-dabdd82133f0] received
+[2026-02-28 19:44:36,256: INFO/ForkPoolWorker-2] Starting video processing for video_id: test123
+[2026-02-28 19:44:36,258: INFO/ForkPoolWorker-2] Video test123: Downloading video (10%)
+[2026-02-28 19:44:36,682: INFO/ForkPoolWorker-1] Video test123: AI coaching feedback (100%)
+[2026-02-28 19:44:38,262: INFO/ForkPoolWorker-2] Video test123: Extracting frames (20%)
+[2026-02-28 19:44:38,686: INFO/ForkPoolWorker-1] Video processing completed for video_id: test123
+[2026-02-28 19:44:38,688: INFO/ForkPoolWorker-1] Task tasks.video_tasks.process_video[6da5dcfb-c619-414e-9459-cd0c9f8b9813] succeeded in 18.04121160199975s: {'video_id': 'test123', 'status': 'completed', 'progress': 100, 'results': {'overall_score': 85, 'step_sequence_score': 90, 'timing_score': 80, 'technique_score': 85, 'visual_quality_score': 88, 'heat_control_score': 82, 'plating_score': 90, 'skill_level': 'Advanced', 'feedback': 'Great job! Your technique is excellent.'}}
+[2026-02-28 19:44:40,266: INFO/ForkPoolWorker-2] Video test123: Action recognition (40%)
+[2026-02-28 19:44:42,270: INFO/ForkPoolWorker-2] Video test123: Object detection (60%)
+[2026-02-28 19:44:44,272: INFO/ForkPoolWorker-2] Video test123: Flame analysis (70%)
+[2026-02-28 19:44:46,276: INFO/ForkPoolWorker-2] Video test123: Visual analysis (80%)
+[2026-02-28 19:44:48,280: INFO/ForkPoolWorker-2] Video test123: Temporal alignment (90%)
+[2026-02-28 19:44:50,284: INFO/ForkPoolWorker-2] Video test123: Generating scores (95%)
+[2026-02-28 19:44:52,289: INFO/ForkPoolWorker-2] Video test123: AI coaching feedback (100%)
+[2026-02-28 19:44:54,293: INFO/ForkPoolWorker-2] Video processing completed for video_id: test123
+[2026-02-28 19:44:54,295: INFO/ForkPoolWorker-2] Task tasks.video_tasks.process_video[c02b3c52-8c02-41fd-9bc1-dabdd82133f0] succeeded in 18.04615057099909s: {'video_id': 'test123', 'status': 'completed', 'progress': 100, 'results': {'overall_score': 85, 'step_sequence_score': 90, 'timing_score': 80, 'technique_score': 85, 'visual_quality_score': 88, 'heat_control_score': 82, 'plating_score': 90, 'skill_level': 'Advanced', 'feedback': 'Great job! Your technique is excellent.'}}
+[2026-02-28 19:59:54,006: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 19:59:54,051: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-02-28 19:59:54,052: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 19:59:54,056: INFO/MainProcess] mingle: searching for neighbors
+[2026-02-28 19:59:55,069: INFO/MainProcess] mingle: all alone
+[2026-02-28 19:59:55,092: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.
+[2026-02-28 20:00:09,438: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 20:00:09,467: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-02-28 20:00:09,469: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 20:00:09,476: INFO/MainProcess] mingle: searching for neighbors
+[2026-02-28 20:00:10,493: INFO/MainProcess] mingle: all alone
+[2026-02-28 20:00:10,511: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.
+[2026-02-28 20:01:34,501: INFO/MainProcess] Task tasks.video_tasks.process_video[60841c4b-06d1-41be-8809-9ce9029db893] received
+[2026-02-28 20:01:34,508: INFO/ForkPoolWorker-1] Starting video processing for video_id: 82c128df-4508-46da-b2c2-8b724ea5ecb9
+[2026-02-28 20:01:34,510: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Downloading video (10%)
+[2026-02-28 20:01:36,514: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Extracting frames (20%)
+[2026-02-28 20:01:38,518: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Action recognition (40%)
+[2026-02-28 20:01:40,522: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Object detection (60%)
+[2026-02-28 20:01:42,526: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Flame analysis (70%)
+[2026-02-28 20:01:44,528: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Visual analysis (80%)
+[2026-02-28 20:01:46,532: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Temporal alignment (90%)
+[2026-02-28 20:01:48,536: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: Generating scores (95%)
+[2026-02-28 20:01:50,540: INFO/ForkPoolWorker-1] Video 82c128df-4508-46da-b2c2-8b724ea5ecb9: AI coaching feedback (100%)
+[2026-02-28 20:01:52,544: INFO/ForkPoolWorker-1] Video processing completed for video_id: 82c128df-4508-46da-b2c2-8b724ea5ecb9
+[2026-02-28 20:01:52,547: INFO/ForkPoolWorker-1] Task tasks.video_tasks.process_video[60841c4b-06d1-41be-8809-9ce9029db893] succeeded in 18.04376133200094s: {'video_id': '82c128df-4508-46da-b2c2-8b724ea5ecb9', 'status': 'completed', 'progress': 100, 'results': {'overall_score': 85, 'step_sequence_score': 90, 'timing_score': 80, 'technique_score': 85, 'visual_quality_score': 88, 'heat_control_score': 82, 'plating_score': 90, 'skill_level': 'Advanced', 'feedback': 'Great job! Your technique is excellent.'}}
+[2026-02-28 20:10:57,454: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 20:10:57,492: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-02-28 20:10:57,493: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 20:10:57,497: INFO/MainProcess] mingle: searching for neighbors
+[2026-02-28 20:10:58,127: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 20:10:58,155: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-02-28 20:10:58,157: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-02-28 20:10:58,161: INFO/MainProcess] mingle: searching for neighbors
+[2026-02-28 20:10:58,517: INFO/MainProcess] mingle: all alone
+[2026-02-28 20:10:58,548: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.
+[2026-02-28 20:10:59,176: INFO/MainProcess] mingle: all alone
+[2026-02-28 20:10:59,199: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.
+[2026-03-01 06:31:12,740: INFO/MainProcess] Task tasks.video_tasks.process_video[4fedbbff-3e39-4582-9658-0bbf44cc6507] received
+[2026-03-01 06:31:12,748: INFO/ForkPoolWorker-1] Starting video processing for video_id: cb448cb1-cea5-459f-891b-100e4c9a0913
+[2026-03-01 06:31:12,750: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Downloading video (10%)
+[2026-03-01 06:31:14,753: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Extracting frames (20%)
+[2026-03-01 06:31:16,757: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Action recognition (40%)
+[2026-03-01 06:31:18,761: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Object detection (60%)
+[2026-03-01 06:31:20,765: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Flame analysis (70%)
+[2026-03-01 06:31:22,767: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Visual analysis (80%)
+[2026-03-01 06:31:24,771: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Temporal alignment (90%)
+[2026-03-01 06:31:26,776: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: Generating scores (95%)
+[2026-03-01 06:31:28,780: INFO/ForkPoolWorker-1] Video cb448cb1-cea5-459f-891b-100e4c9a0913: AI coaching feedback (100%)
+[2026-03-01 06:31:30,784: INFO/ForkPoolWorker-1] Video processing completed for video_id: cb448cb1-cea5-459f-891b-100e4c9a0913
+[2026-03-01 06:31:30,786: INFO/ForkPoolWorker-1] Task tasks.video_tasks.process_video[4fedbbff-3e39-4582-9658-0bbf44cc6507] succeeded in 18.044168397995236s: {'video_id': 'cb448cb1-cea5-459f-891b-100e4c9a0913', 'status': 'completed', 'progress': 100, 'results': {'overall_score': 85, 'step_sequence_score': 90, 'timing_score': 80, 'technique_score': 85, 'visual_quality_score': 88, 'heat_control_score': 82, 'plating_score': 90, 'skill_level': 'Advanced', 'feedback': 'Great job! Your technique is excellent.'}}
+[2026-03-01 06:42:17,716: INFO/MainProcess] Task tasks.video_tasks.test_task[f9920f94-606f-4ef8-8b7c-704e85395680] received
+[2026-03-01 06:42:17,720: INFO/ForkPoolWorker-1] Test task received message: Hello from BharatChef API!
+[2026-03-01 06:42:20,725: INFO/ForkPoolWorker-1] Task tasks.video_tasks.test_task[f9920f94-606f-4ef8-8b7c-704e85395680] succeeded in 3.006757723996998s: {'status': 'success', 'message': 'Processed: Hello from BharatChef API!', 'timestamp': 1772347340.7234201}
+[2026-03-01 13:08:41,467: INFO/MainProcess] Task tasks.video_tasks.process_video[ca26d739-2c90-46c6-9eb4-4213382041e7] received
+[2026-03-01 13:08:41,470: INFO/ForkPoolWorker-1] Starting video processing for video_id: aaf86fc9-0226-4b40-b492-382af4561c94
+[2026-03-01 13:08:41,472: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Downloading video (10%)
+[2026-03-01 13:08:43,475: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Extracting frames (20%)
+[2026-03-01 13:08:45,479: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Action recognition (40%)
+[2026-03-01 13:08:47,483: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Object detection (60%)
+[2026-03-01 13:08:49,488: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Flame analysis (70%)
+[2026-03-01 13:08:51,492: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Visual analysis (80%)
+[2026-03-01 13:08:53,496: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Temporal alignment (90%)
+[2026-03-01 13:08:55,500: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: Generating scores (95%)
+[2026-03-01 13:08:57,504: INFO/ForkPoolWorker-1] Video aaf86fc9-0226-4b40-b492-382af4561c94: AI coaching feedback (100%)
+[2026-03-01 13:08:59,508: INFO/ForkPoolWorker-1] Video processing completed for video_id: aaf86fc9-0226-4b40-b492-382af4561c94
+[2026-03-01 13:08:59,510: INFO/ForkPoolWorker-1] Task tasks.video_tasks.process_video[ca26d739-2c90-46c6-9eb4-4213382041e7] succeeded in 18.04164355401008s: {'video_id': 'aaf86fc9-0226-4b40-b492-382af4561c94', 'status': 'completed', 'progress': 100, 'results': {'overall_score': 85, 'step_sequence_score': 90, 'timing_score': 80, 'technique_score': 85, 'visual_quality_score': 88, 'heat_control_score': 82, 'plating_score': 90, 'skill_level': 'Advanced', 'feedback': 'Great job! Your technique is excellent.'}}
+[2026-03-01 16:42:05,258: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-03-01 16:42:05,301: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-03-01 16:42:05,303: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-03-01 16:42:05,307: INFO/MainProcess] mingle: searching for neighbors
+[2026-03-01 16:42:05,484: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-03-01 16:42:05,511: INFO/MainProcess] Connected to redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+[2026-03-01 16:42:05,513: WARNING/MainProcess] /opt/bharatchef/venv/lib/python3.9/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-03-01 16:42:05,520: INFO/MainProcess] mingle: searching for neighbors
+[2026-03-01 16:42:06,326: INFO/MainProcess] mingle: all alone
+[2026-03-01 16:42:06,347: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.
+[2026-03-01 16:42:06,536: INFO/MainProcess] mingle: all alone
+[2026-03-01 16:42:06,554: INFO/MainProcess] celery@ip-172-31-15-37.ap-south-2.compute.internal ready.

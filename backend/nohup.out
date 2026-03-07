@@ -1,0 +1,161 @@
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-02-28 19:37:34
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7f2550d6b5e0
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-02-28 19:59:53
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7f4e28f814f0
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-02-28 20:00:09
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7f46e71104f0
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+
+
+Restarting celery worker (/opt/bharatchef/venv/bin/celery -A celery_app worker --loglevel=info --logfile=/opt/bharatchef/logs/celery.log)
+
+Restarting celery worker (/opt/bharatchef/venv/bin/celery -A celery_app worker --loglevel=info --logfile=/opt/bharatchef/logs/celery.log)
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-02-28 20:10:57
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7f859b971a60
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-02-28 20:10:58
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7fdbee497a60
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+
+
+worker: Warm shutdown (MainProcess)
+
+worker: Warm shutdown (MainProcess)
+
+Restarting celery worker (/opt/bharatchef/venv/bin/celery -A celery_app worker --loglevel=info --logfile=/opt/bharatchef/logs/celery.log)
+
+Restarting celery worker (/opt/bharatchef/venv/bin/celery -A celery_app worker --loglevel=info --logfile=/opt/bharatchef/logs/celery.log)
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-03-01 16:42:05
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7fcfa4e87ca0
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+
+ 
+ -------------- celery@ip-172-31-15-37.ap-south-2.compute.internal v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-4.14.355-280.714.amzn2.x86_64-x86_64-with-glibc2.26 2026-03-01 16:42:05
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         bharatchef:0x7fdc24eb9ca0
+- ** ---------- .> transport:   redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379//
+- ** ---------- .> results:     redis://bharatchef-redis.hmxvpr.0001.aps2.cache.amazonaws.com:6379/
+- *** --- * --- .> concurrency: 2 (prefork)
+-- ******* ---- .> task events: ON
+--- ***** ----- 
+ -------------- [queues]
+                .> default          exchange=default(direct) key=default
+                .> video_processing exchange=video_processing(direct) key=video.process
+
+[tasks]
+  . tasks.video_tasks.cleanup_old_videos
+  . tasks.video_tasks.process_video
+  . tasks.video_tasks.test_task
+

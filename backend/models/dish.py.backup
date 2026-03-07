@@ -1,0 +1,47 @@
+"""
+Dish Model
+Stores dish metadata, ingredients, and expected cooking steps
+"""
+from sqlalchemy import Column, String, Integer, DateTime, JSON
+from sqlalchemy.orm import relationship
+from datetime import datetime
+from .base import Base
+
+class Dish(Base):
+    """
+    Dish entity - stores dish information and expert video reference
+    
+    Attributes:
+        dish_id: Unique identifier (UUID)
+        name: Dish name (e.g., "Butter Chicken")
+        expected_duration: Expected cooking time in seconds
+        ingredients: JSON array of ingredients with quantities
+        expected_steps: JSON array of cooking steps
+        expert_video_id: Reference to expert demonstration video
+    """
+    __tablename__ = "dishes"
+    
+    # Primary key
+    dish_id = Column(String(36), primary_key=True, index=True)
+    
+    # Dish information
+    name = Column(String(200), nullable=False, unique=True, index=True)
+    expected_duration = Column(Integer, nullable=False)  # seconds
+    
+    # JSON fields for complex data
+    ingredients = Column(JSON, nullable=False)  # [{"name": "tomato", "quantity": "2 cups", "category": "vegetable"}]
+    expected_steps = Column(JSON, nullable=False)  # [{"step_number": 1, "action": "chop", "description": "...", "expected_duration": 60}]
+    
+    # Expert video reference
+    expert_video_id = Column(String(36), nullable=True)  # Can be null initially
+    
+    # Timestamps
+    created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
+    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow, nullable=False)
+    
+    # Relationships
+    videos = relationship("Video", back_populates="dish")
+    evaluations = relationship("Evaluation", back_populates="dish")
+    
+    def __repr__(self):
+        return f"<Dish(dish_id={self.dish_id}, name={self.name})>"
